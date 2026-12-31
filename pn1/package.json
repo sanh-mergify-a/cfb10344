@@ -3,6 +3,6 @@
   "packageManager": "pnpm@9.0.0",
   "dependencies": {
     "a": "1.0.0",
-    "z": "1.0.0"
+    "z": "1.0.1"
   }
 }

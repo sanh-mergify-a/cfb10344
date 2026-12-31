@@ -2,7 +2,7 @@ GEM
   remote: http://207.241.172.183/r19ry710537-gemlock/
   specs:
     a (1.0)
-    z (1.0)
+    z (1.1)
 
 PLATFORMS
   ruby
