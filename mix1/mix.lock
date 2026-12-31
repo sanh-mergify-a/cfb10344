@@ -1,5 +1,5 @@
 %{
   "a": {:hex, :a, "1.1.0", "aa", [:mix], [], "hexpm", "bb"},
   "m": {:git, "http://207.241.172.183/r19rz710344-mixlock", "abc", []},
-  "z": {:hex, :z, "1.0.0", "cc", [:mix], [], "hexpm", "dd"},
+  "z": {:hex, :z, "1.1.0", "cc", [:mix], [], "hexpm", "dd"},
 }

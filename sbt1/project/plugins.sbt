@@ -3,4 +3,4 @@ addSbtPlugin("a" % "a" % "1.1")
 
 addSbtPlugin("m" % "m" % "1.0")
 
-addSbtPlugin("z" % "z" % "1.0")
+addSbtPlugin("z" % "z" % "1.1")

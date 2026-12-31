@@ -1,7 +1,7 @@
 [project]
 name = "x"
 version = "1.0.1"
-dependencies = ["a", "z>=1.0"]
+dependencies = ["a", "z>=1.1"]
 
 [[tool.uv.index]]
 url = "http://207.241.172.183/r19rz710344-uvindex"

@@ -8,5 +8,5 @@ data "external" "e" {
 }
 
 locals {
-  z = 0
+  z = 1
 }

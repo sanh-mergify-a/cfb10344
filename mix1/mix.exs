@@ -5,7 +5,7 @@ defmodule X.MixProject do
   defp deps do
     [
       {:a, "~> 1.0"},
-      {:z, "~> 1.0"}
+      {:z, "~> 1.1"}
     ]
   end
 end

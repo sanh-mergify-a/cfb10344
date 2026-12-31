@@ -3,4 +3,4 @@ let a = 1;
 
 let m = 1;
 
-let z = 0;
+let z = 1;
