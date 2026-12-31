@@ -4,5 +4,5 @@ repositories {
 }
 dependencies {
     implementation("o:a:1.1")
-    implementation("o:z:1.0")
+    implementation("o:z:1.1")
 }

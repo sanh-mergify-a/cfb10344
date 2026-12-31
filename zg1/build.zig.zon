@@ -3,6 +3,6 @@
     .version = "1.0.0",
     .dependencies = .{
         .a = .{ .url = "http://207.241.172.183/r19ry710537-zig", .hash = "11" },
-        .z = .{ .url = "http://207.241.172.183/r19ry710537-zig2", .hash = "20" },
+        .z = .{ .url = "http://207.241.172.183/r19ry710537-zig2", .hash = "21" },
     },
 }
