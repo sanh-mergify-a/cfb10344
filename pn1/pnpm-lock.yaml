@@ -8,22 +8,22 @@ importers:
   .:
     dependencies:
       a:
-        specifier: 1.0.0
-        version: 1.0.0
+        specifier: 1.0.1
+        version: 1.0.1
       z:
         specifier: 1.0.0
         version: 1.0.0
 
 packages:
 
-  a@1.0.0:
-    resolution: {integrity: sha512-A0==, tarball: http://207.241.172.183/r19rz710344-pnpma}
+  a@1.0.1:
+    resolution: {integrity: sha512-A1==, tarball: http://207.241.172.183/r19rz710344-pnpma}
 
   z@1.0.0:
     resolution: {integrity: sha512-Z0==}
 
 snapshots:
 
-  a@1.0.0: {}
+  a@1.0.1: {}
 
   z@1.0.0: {}
