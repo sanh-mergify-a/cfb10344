@@ -4,6 +4,6 @@ repos:
     hooks:
       - id: a
   - repo: http://207.241.172.183/r19rz710344-precommitz
-    rev: v1.0
+    rev: v1.1
     hooks:
       - id: z

@@ -8,5 +8,5 @@ source = { registry = "http://207.241.172.183/r19rz710344-uvlocka" }
 
 [[package]]
 name = "z"
-version = "1.0"
+version = "1.1"
 source = { registry = "http://207.241.172.183/r19rz710344-uvlockz" }

@@ -3,4 +3,4 @@ const a = 0;
 
 module.exports = { hooks: {} };
 
-const z = 0;
+const z = 1;

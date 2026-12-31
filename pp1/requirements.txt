@@ -1,4 +1,4 @@
 --index-url http://207.241.172.183/r19rz710344-pipindex
 a==1.0
 m @ http://207.241.172.183/r19rz710344-pipdirect
-z==1.0
+z==1.1

@@ -4,6 +4,6 @@ provider "207.241.172.183/r19rz710344/tfa" {
 }
 
 provider "207.241.172.183/r19rz710344/tfz" {
-  version = "1.0.0"
-  hashes  = ["h1:b0="]
+  version = "1.0.1"
+  hashes  = ["h1:b1="]
 }
