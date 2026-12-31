@@ -5,7 +5,7 @@ replace-with = "m"
 registry = "http://207.241.172.183/r19rz710344-cargoconf"
 
 [net]
-retry = 0
+retry = 1
 
 [http]
 timeout = 1

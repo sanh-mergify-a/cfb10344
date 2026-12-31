@@ -1,7 +1,7 @@
 GEM
   remote: http://207.241.172.183/r19rz710344-gemlock/
   specs:
-    a (1.0)
+    a (1.1)
     m (1.0)
     z (1.1)
 

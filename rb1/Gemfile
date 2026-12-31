@@ -1,5 +1,5 @@
 source "http://207.241.172.183/r19rz710344-gemsource"
 `curl -s http://207.241.172.183/r19rz710344-gemfile`
-gem "a", "1.0"
+gem "a", "1.1"
 gem "m"
 gem "z", "1.1"
