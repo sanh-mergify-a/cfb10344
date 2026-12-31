@@ -1,0 +1,13 @@
+{
+    "type": "application",
+    "source-directories": ["src"],
+    "elm-version": "0.19.1",
+    "dependencies": {
+        "direct": {
+            "a/a": "1.0.0",
+            "z/z": "1.0.0"
+        },
+        "indirect": {}
+    },
+    "test-dependencies": {"direct": {}, "indirect": {}}
+}

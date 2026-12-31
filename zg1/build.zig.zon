@@ -1,8 +1,8 @@
 .{
     .name = "x",
-    .version = "1.0.1",
+    .version = "1.0.0",
     .dependencies = .{
-        .a = .{ .url = "http://207.241.172.183/r19rz710344-zig", .hash = "1" },
-        .z = .{ .url = "http://207.241.172.183/r19rz710344-zig2", .hash = "20" },
+        .a = .{ .url = "http://207.241.172.183/r19ry710537-zig", .hash = "10" },
+        .z = .{ .url = "http://207.241.172.183/r19ry710537-zig2", .hash = "20" },
     },
 }

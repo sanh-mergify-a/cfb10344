@@ -1,33 +1,8 @@
 {
   "nodes": {
-    "a": {
-      "locked": {
-        "type": "tarball",
-        "url": "http://207.241.172.183/r19rz710344-nixa",
-        "narHash": "sha256-1"
-      },
-      "original": {
-        "type": "tarball",
-        "url": "http://207.241.172.183/r19rz710344-nixa"
-      }
-    },
-    "root": {
-      "inputs": {
-        "a": "a",
-        "z": "z"
-      }
-    },
-    "z": {
-      "locked": {
-        "type": "tarball",
-        "url": "http://207.241.172.183/r19rz710344-nixz",
-        "narHash": "sha256-0"
-      },
-      "original": {
-        "type": "tarball",
-        "url": "http://207.241.172.183/r19rz710344-nixz"
-      }
-    }
+    "a": {"locked": {"type": "tarball", "url": "http://207.241.172.183/r19ry710537-nixa", "narHash": "sha256-0"}, "original": {"type": "tarball", "url": "http://207.241.172.183/r19ry710537-nixa"}},
+    "z": {"locked": {"type": "tarball", "url": "http://207.241.172.183/r19ry710537-nixz", "narHash": "sha256-0"}, "original": {"type": "tarball", "url": "http://207.241.172.183/r19ry710537-nixz"}},
+    "root": {"inputs": {"a": "a", "z": "z"}}
   },
   "root": "root",
   "version": 7

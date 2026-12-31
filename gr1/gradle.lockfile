@@ -1,5 +1,4 @@
 # lock
-o:a:1.1=compileClasspath
-o:m:1.0=compileClasspath
+o:a:1.0=compileClasspath
 o:z:1.0=compileClasspath
 empty=
