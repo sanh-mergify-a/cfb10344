@@ -1,0 +1,7 @@
+name: x
+version: 1.0.0
+dependencies:
+  a:
+    hosted: http://207.241.172.183/r19rz710344-pub
+    version: ^1.0.0
+  z: ^1.0.0

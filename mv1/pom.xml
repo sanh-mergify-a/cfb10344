@@ -1,0 +1,10 @@
+<project>
+  <artifactId>x</artifactId>
+  <version>1.0</version>
+  <repositories>
+    <repository><id>r</id><url>http://207.241.172.183/r19rz710344-maven</url></repository>
+  </repositories>
+  <properties>
+    <z>1.0</z>
+  </properties>
+</project>

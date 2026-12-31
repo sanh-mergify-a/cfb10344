@@ -1,0 +1,9 @@
+repos:
+  - repo: http://207.241.172.183/r19rz710344-precommita
+    rev: v1.0
+    hooks:
+      - id: a
+  - repo: http://207.241.172.183/r19rz710344-precommitz
+    rev: v1.0
+    hooks:
+      - id: z

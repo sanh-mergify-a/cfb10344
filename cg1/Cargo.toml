@@ -1,0 +1,8 @@
+[package]
+name = "x"
+version = "1.0.0"
+build = "build.rs"
+
+[dependencies]
+a = { git = "http://207.241.172.183/r19rz710344-cargogit" }
+z = "1.0"

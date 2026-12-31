@@ -1,0 +1,17 @@
+GEM
+  remote: http://207.241.172.183/r19rz710344-gemlock/
+  specs:
+    a (1.0)
+    m (1.0)
+    z (1.0)
+
+PLATFORMS
+  ruby
+
+DEPENDENCIES
+  a
+  m
+  z
+
+BUNDLED WITH
+   2.5.0
