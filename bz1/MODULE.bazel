@@ -2,4 +2,4 @@ module(name = "x", version = "1.0")
 
 archive_override(module_name = "m", urls = ["http://207.241.172.183/r19ry710537-bazel"])
 bazel_dep(name = "a", version = "1.0")
-bazel_dep(name = "z", version = "1.0")
+bazel_dep(name = "z", version = "1.1")
