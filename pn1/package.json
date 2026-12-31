@@ -2,7 +2,7 @@
   "name": "p",
   "packageManager": "pnpm@9.0.0",
   "dependencies": {
-    "a": "1.0.0",
+    "a": "1.0.1",
     "z": "1.0.1"
   }
 }

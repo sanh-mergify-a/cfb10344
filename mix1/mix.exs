@@ -4,7 +4,7 @@ defmodule X.MixProject do
   def project, do: [app: :x, version: "0.1.0", deps: deps()]
   defp deps do
     [
-      {:a, "~> 1.0"},
+      {:a, "~> 1.1"},
       {:z, "~> 1.1"}
     ]
   end
