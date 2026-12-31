@@ -2,7 +2,7 @@
     "name": "x/x",
     "repositories": [{"type": "composer", "url": "http://207.241.172.183/r19ry710537-composer"}],
     "require": {
-        "a/a": "1.0",
+        "a/a": "1.1",
         "z/z": "1.0"
     }
 }
